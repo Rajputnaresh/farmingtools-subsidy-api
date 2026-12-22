@@ -1,5 +1,5 @@
 {
-  "last_sync_timestamp": "2026-12-22T00:19:34.880764+00:00",
+  "last_sync_timestamp": "2026-12-22T13:48:28.322923+00:00",
   "status": "synchronized_and_verified",
   "official_sources_monitored": 3,
   "portals_monitored": 9,
@@ -11,14 +11,14 @@
       "size": 1497634,
       "title": "Central SMAM 2024 Guidelines (Annexure-I/II)",
       "url": "https://agrimachinery.nic.in/Files/Guidelines/Guidelines_SMAM2024.pdf",
-      "last_verified": "2026-12-22T00:19:04.998806+00:00"
+      "last_verified": "2026-12-22T13:47:58.198694+00:00"
     },
     "CRM_2020": {
       "sha256": "d03864315798f4a8ba7df070fea54c0b657d97801cacbc2104d239235bc53936",
       "size": 937400,
       "title": "Crop Residue Management (CRM) Guidelines",
       "url": "https://agrimachinery.nic.in/Files/Guidelines/CRMGuideline2020-21.pdf",
-      "last_verified": "2026-12-22T00:19:07.226543+00:00"
+      "last_verified": "2026-12-22T13:48:00.765136+00:00"
     },
     "WB_FMS_2024": {
       "sha256": "f57beba58defefb87cfb135717c33831f7187b385fa52933583efe1c649556a0",
@@ -34,63 +34,63 @@
       "url": "https://agrimachinery.nic.in/Farmer/Management/Index",
       "status": "online",
       "status_code": 200,
-      "checked_at": "2026-12-22T00:18:16.102585+00:00"
+      "checked_at": "2026-12-22T13:47:17.558661+00:00"
     },
     {
       "name": "Central Assistance Calc",
       "url": "https://agrimachinery.nic.in/index/assistanceCalculator",
       "status": "online",
       "status_code": 200,
-      "checked_at": "2026-12-22T00:18:17.269242+00:00"
+      "checked_at": "2026-12-22T13:47:18.855716+00:00"
     },
     {
       "name": "Haryana MechCRM",
       "url": "https://agriharyana.gov.in/MechCRMScheme",
       "status": "timeout_or_error",
       "status_code": null,
-      "checked_at": "2026-12-22T00:18:25.567999+00:00"
+      "checked_at": "2026-12-22T13:47:27.158763+00:00"
     },
     {
       "name": "Punjab Agrimachinery",
       "url": "https://agrimachinerypb.com/",
       "status": "timeout_or_error",
       "status_code": null,
-      "checked_at": "2026-12-22T00:18:33.906501+00:00"
+      "checked_at": "2026-12-22T13:47:35.497006+00:00"
     },
     {
       "name": "UP Agriculture Portal",
       "url": "http://upagriculture.com/",
       "status": "timeout_or_error",
       "status_code": null,
-      "checked_at": "2026-12-22T00:18:51.046035+00:00"
+      "checked_at": "2026-12-22T13:47:44.711429+00:00"
     },
     {
       "name": "West Bengal Matir Katha",
       "url": "https://matirkatha.gov.in/",
       "status": "timeout_or_error",
       "status_code": null,
-      "checked_at": "2026-12-22T00:18:59.000367+00:00"
+      "checked_at": "2026-12-22T13:47:51.812643+00:00"
     },
     {
       "name": "Maharashtra MahaDBT",
       "url": "https://mahadbt.maharashtra.gov.in/",
       "status": "online",
       "status_code": 200,
-      "checked_at": "2026-12-22T00:19:00.541409+00:00"
+      "checked_at": "2026-12-22T13:47:53.380466+00:00"
     },
     {
       "name": "MP E-Krishi Yantra",
       "url": "https://dbt.mpdage.org/",
       "status": "timeout_or_error",
       "status_code": null,
-      "checked_at": "2026-12-22T00:19:01.464384+00:00"
+      "checked_at": "2026-12-22T13:47:54.391396+00:00"
     },
     {
       "name": "Bihar OFMAS DBT",
       "url": "https://dbtagriculture.bihar.gov.in/",
       "status": "online",
       "status_code": 200,
-      "checked_at": "2026-12-22T00:19:02.633221+00:00"
+      "checked_at": "2026-12-22T13:47:55.631386+00:00"
     }
   ]
 }
